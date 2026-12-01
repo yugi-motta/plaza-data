@@ -1206,16 +1206,16 @@
     "nameOverride": { "en": "Pokémon Center BANGKOK", "ja": "ポケモンセンターバンコク" },
     "category": "pokemon-center",
     "about": {
-      "en": "Pokémon Center BANGKOK is Thailand's first permanent Pokémon Center, planned to open in 2026 at centralwOrld in Bangkok. The store is expected to serve as an official Pokémon retail and event space with merchandise, Pokémon Trading Card Game activities, and special events.",
-      "ja": "ポケモンセンターバンコクは、タイ初の常設ポケモンセンターとして、2026年にバンコクのcentralwOrldでオープン予定の店舗です。ポケモングッズの販売に加え、ポケモンカードゲームのイベントや特別企画も行われる公式拠点として展開される予定です。"
+      "en": "Thailand's first Pokémon Center is on the sixth floor of centralwOrld in Bangkok. Pikachu and Shaymin greet visitors at the entrance, and a large tree stands at the heart of the shop. Alongside official Pokémon goods, the store has a dedicated area for playing the Pokémon Trading Card Game.",
+      "ja": "タイ初のポケモンセンターは、バンコクのcentralwOrldの6階にあります。入口ではピカチュウとシェイミが出迎え、店内の中央には大きな木があります。公式のポケモングッズを販売するほか、ポケモンカードゲームを楽しめる専用スペースもあります。"
     },
     "timeline": [
-      { "label": { "en": "Opening", "ja": "オープン予定" }, "date": { "en": "2026", "ja": "2026年" } }
+      { "label": { "en": "Opened", "ja": "オープン" }, "date": { "en": "December 1, 2026", "ja": "2026年12月1日" } }
     ],
     "goodToKnow": [
-      { "icon": "clock.badge.questionmark", "text": { "en": "Exact opening date has not been announced yet", "ja": "具体的なオープン日はまだ発表されていません" } },
-      { "icon": "building.2", "text": { "en": "Located at centralwOrld in central Bangkok", "ja": "バンコク中心部のcentralwOrldに出店予定です" } },
-      { "icon": "bag", "text": { "en": "Thailand's first permanent Pokémon Center", "ja": "タイ初の常設ポケモンセンターです" } }
+      { "icon": "ticket", "text": { "en": "Check Pokémon Thailand for current entry rules and purchase limits", "ja": "入店方法や購入制限は、ポケモンタイの公式サイトで事前に確認できます" } },
+      { "icon": "bag", "text": { "en": "Look for Pikachu plush toys in outfits inspired by traditional Thai clothing", "ja": "タイの伝統衣装をモチーフにした服を着たピカチュウのぬいぐるみがあります" } },
+      { "icon": "tram", "text": { "en": "The nearest BTS Skytrain stop is Chit Lom (E1)", "ja": "最寄り駅はBTSスクンビット線のチットロム駅（E1）です" } }
     ],
     "info": {
       "website": "https://th.portal-pokemon.com/shop/",
@@ -1224,7 +1224,7 @@
         "ja": "タイ バンコク都パトゥムワン区 ラーマ1世通り999/9 centralwOrld"
       }
     },
-    "tags": ["opening-soon"],
+    "tags": ["recently-opened"],
     "coordinate": "13.746681, 100.539307"
   },
   {
