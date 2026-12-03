@@ -1205,12 +1205,22 @@
     "id": "pokemon-center-bangkok",
     "nameOverride": { "en": "Pokémon Center BANGKOK", "ja": "ポケモンセンターバンコク" },
     "category": "pokemon-center",
+    "hours": [
+      {
+        "day": { "en": "Mon - Sun", "ja": "毎日" },
+        "hours": { "en": "10:00 AM - 10:00 PM", "ja": "10:00 - 22:00" }
+      }
+    ],
     "about": {
       "en": "Thailand's first Pokémon Center is on the sixth floor of centralwOrld in Bangkok. Pikachu and Shaymin greet visitors at the entrance, and a large tree stands at the heart of the shop. Alongside official Pokémon goods, the store has a dedicated area for playing the Pokémon Trading Card Game.",
       "ja": "タイ初のポケモンセンターは、バンコクのcentralwOrldの6階にあります。入口ではピカチュウとシェイミが出迎え、店内の中央には大きな木があります。公式のポケモングッズを販売するほか、ポケモンカードゲームを楽しめる専用スペースもあります。"
     },
     "timeline": [
       { "label": { "en": "Opened", "ja": "オープン" }, "date": { "en": "December 1, 2026", "ja": "2026年12月1日" } }
+    ],
+    "characterStatues": [
+      { "en": "Pikachu", "ja": "ピカチュウ" },
+      { "en": "Shaymin", "ja": "シェイミ" }
     ],
     "goodToKnow": [
       { "icon": "ticket", "text": { "en": "Check Pokémon Thailand for current entry rules and purchase limits", "ja": "入店方法や購入制限は、ポケモンタイの公式サイトで事前に確認できます" } },
